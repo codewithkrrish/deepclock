@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepclock"
+version = "1.0.0"
+description = "A terminal focus-session tracker: start a session, do the work, stop it — streaks and stats included."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Krrish", email = "codewithkrrish7@gmail.com" }]
+keywords = ["focus", "pomodoro", "productivity", "time-tracking", "cli", "deep-work"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+deepclock = "deepclock.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/codewithkrrish/deepclock"
+Source = "https://github.com/codewithkrrish/deepclock"
+
+[tool.setuptools.packages.find]
+where = ["src"]
